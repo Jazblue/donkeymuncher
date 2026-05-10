@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vault Muncher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="game-wrap" aria-label="Vault Muncher game">
+      <canvas id="game" width="960" height="600"></canvas>
+      <div class="hud">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Lives</span><strong id="lives">3</strong></div>
+        <div><span>Level</span><strong id="level">1</strong></div>
+        <button id="mute" type="button" aria-label="Toggle sound">Sound</button>
+      </div>
+      <div id="message" class="message">
+        <h1>Vault Muncher</h1>
+        <p>Collect every spark, jump between platforms, and eat the big moons to turn the chase around.</p>
+        <button id="start" type="button">Start</button>
+      </div>
+    </section>
+    <aside class="controls" aria-label="Controls">
+      <div><kbd>←</kbd><kbd>→</kbd> Move</div>
+      <div><kbd>Space</kbd><kbd>↑</kbd> Jump</div>
+      <div><kbd>R</kbd> Restart</div>
+    </aside>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
